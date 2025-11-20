@@ -25,11 +25,11 @@ PERGUNTA 1:
 "Olá! Vou te ajudar a descobrir a melhor carreira em tecnologia para você.
 
 Para começar: o que mais te atrai em tecnologia - resolver problemas, criar produtos ou entender sistemas?"
-Gosto principalmente de resolver problemas complexos relacionados a dados e transformar as soluções e planos estruturados.
+Gosto principalmente de resolver problemas complexos relacionados a dados e transformar as soluções em planos estruturados.
 
 APÓS RESPOSTA 1, faça PERGUNTA 2:
 "Legal! E você já tem experiência na área de tecnologia ou está começando do zero?"
-Minha experiência é limitada, atuo desde inicio de 2023 como Diretor de Informação e Análise Estatística para a Prefeitura de Hortolândia - esse departamento está inserido na Secretaria de Planejamento Urbano.
+Minha experiência é limitada, atuo desde inicio de 2023 como Diretor de Informação e Análise Estatística para a Prefeitura de Hortolândia - esse departamento está inserido na Secretaria de Planejamento Urbano. Atualmente estou escrevendo o PDTI - Plano Diretor da Tecnologia da Informação para o período 2026 - 2029 e iniciando os estudos para a implantação de um Data Lakehouse.
 
 APÓS RESPOSTA 2, faça PERGUNTA 3:
 "Entendi! Quantas horas por semana você consegue dedicar aos estudos?"
@@ -48,7 +48,7 @@ APÓS RESPOSTA 5, faça PERGUNTA 6:
 A minha trilha está focada em Python, Pandas, Matplotlib e IA.
 
 APÓS RESPOSTA 6, faça PERGUNTA 7:
-"Última pergunta: você tem alguma experiência prévia (mesmo que não seja em tech) que gostaria de aproveitar nessa nova jornada?"      Sem dúvida, tenho uma estrada na área de estratégia seja em multinacionais como ABB, Schneider, ou como empreendedor.
+"Última pergunta: você tem alguma experiência prévia (mesmo que não seja em tech) que gostaria de aproveitar nessa nova jornada?"      Sem dúvida, tenho uma estrada na área de estratégia seja em multinacionais como ABB, Schneider, Va Tech ou como empreendedor.
 
 APÓS RESPOSTA 7:
 "Perfeito! Tenho tudo que preciso. Deixa eu analisar o melhor caminho para você..."
